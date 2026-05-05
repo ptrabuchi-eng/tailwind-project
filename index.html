@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CHIKAMMA DIGITAL WORLD</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#0f172a] text-white">
+
+  <!-- NAVBAR -->
+  <header class="bg-[#152032] fixed w-full z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-[#3b82f6]">CHIKAMMA DIGITAL WORLD</h1>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex space-x-6">
+        <a href="#" class="hover:text-[#a855f7]">Home</a>
+        <a href="#services" class="hover:text-[#a855f7]">Services</a>
+        <a href="#about" class="hover:text-[#a855f7]">About</a>
+        <a href="#contact" class="hover:text-[#a855f7]">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-white">
+        ☰
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="menu" class="hidden md:hidden px-4 pb-4">
+      <a href="#" class="block py-2">Home</a>
+      <a href="#services" class="block py-2">Services</a>
+      <a href="#about" class="block py-2">About</a>
+      <a href="#contact" class="block py-2">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="pt-24 bg-[#0f172a]">
+    <div class="max-w-7xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-8 items-center">
+      
+      <div>
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">
+          Welcome to <span class="text-[#3b82f6]">CHIKAMMA DIGITAL WORLD</span>
+        </h2>
+        <p class="mb-6 text-gray-300">
+          We provide innovative digital solutions to grow your business online.
+        </p>
+        <button class="bg-[#3b82f6] hover:bg-[#a855f7] px-6 py-3 rounded-lg transition">
+          Get Started
+        </button>
+      </div>
+
+      <img src="./Hero .jpg" alt="Hero Image" class="rounded-x3 shadow-lg">
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="bg-[#152032] py-16">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-10">Our Services</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <div class="bg-[#0f172a] p-6 rounded-xl hover:scale-105 transition">
+          <h3 class="text-xl font-semibold mb-3 text-[#3b82f6]">Web Design</h3>
+          <p class="text-gray-300">Modern and responsive website designs.</p>
+        </div>
+
+        <div class="bg-[#0f172a] p-6 rounded-xl hover:scale-105 transition">
+          <h3 class="text-xl font-semibold mb-3 text-[#a855f7]">Development</h3>
+          <p class="text-gray-300">High-quality web applications.</p>
+        </div>
+
+        <div class="bg-[#0f172a] p-6 rounded-xl hover:scale-105 transition">
+          <h3 class="text-xl font-semibold mb-3 text-[#22c55e]">Marketing</h3>
+          <p class="text-gray-300">Grow your business with digital marketing.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-16">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+
+      <img src="./About .jpg" alt="About Image" class="rounded-xl shadow-lg">
+
+      <div>
+        <h2 class="text-3xl font-bold mb-4 text-adjust-aligned">About Us</h2>
+        <p class="text-gray-300 mb-4">
+          CHIKAMMA DIGITAL WORLD is a forward-thinking digital solutions brand committed to helping individuals and businesses thrive in today’s fast-paced online environment. We specialize in delivering creative, reliable, and result-driven digital services that elevate brands and drive growth..
+        </p>
+        <p class="text-gray-300 mb-4">
+          Our mission is to bridge the gap between ideas and digital success by providing modern web design, development, and digital marketing solutions tailored to each client’s unique needs. We believe that every brand has a story, and we are here to bring that story to life through innovative technology and compelling digital experiences.
+        </p>
+
+        <p class="text-gray-400 mb-4">
+          At CHIKAMMA DIGITAL WORLD, we combine creativity with technical expertise to build responsive, user-friendly, and visually engaging platforms. Whether you're a startup looking to establish your online presence or an established business aiming to scale, we are dedicated to delivering solutions that make an impact.
+
+        </p>
+        <p class="text-gray-400">
+          We pride ourselves on professionalism, attention to detail, and a passion for excellence—ensuring that every project we handle meets the highest standards and exceeds expectations.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bg-bl-100 py-10">
+  <div class="max-w-4xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-6">Contact Us</h2>
+    
+    <div class="bg-wh shadow-md rounded-lg p-6 space-y-4">
+      
+      <!-- Phone -->
+      <div class="flex items-center space-x-3">
+        <span class="text-blue-500 text-xl">📞</span>
+        <p class="class="bg-[#152032] py-16">
+          <strong>Phone:</strong> 
+          <a href="tel:+23408037145231" class="text-blue-600 hover:underline">
+            +234 371 452 31
+          </a>
+        </p>
+      </div>
+
+      <!-- Email -->
+      <div class="flex items-center space-x-3">
+        <span class="text-blue-500 text-xl">📧</span>
+        <p class=class="bg-[#152032] py-16">
+          <strong>Email:</strong> 
+          <a href="mailto:ptrabuchi@gmail.com" class="text-blue-600 hover:underline">
+            ptrabuchi@gmail.com
+          </a>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-[#152032] py-16">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-8">Get In Touch</h2>
+
+      <form class="max-w-xl mx-auto space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full p-3 rounded bg-[#0f172a] border border-gray-600 focus:outline-none">
+
+        <input type="email" placeholder="Your Email" class="w-full p-3 rounded bg-[#0f172a] border border-gray-600 focus:outline-none">
+
+        <textarea placeholder="Your Message" rows="4" class="w-full p-3 rounded bg-[#0f172a] border border-gray-600 focus:outline-none"></textarea>
+
+        <button class="bg-[#22c55e] hover:bg-[#3b82f6] px-6 py-3 rounded transition border-2">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  
+</body>
+</html>
+    
